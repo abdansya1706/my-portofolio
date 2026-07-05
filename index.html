@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio Abdan - Menampilkan proyek dan kontak saya.">
+    <title>Portofolio - Abdan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loader" aria-hidden="true">
+        <div class="loader-orbit"></div>
+        <div class="loader-letter">A</div>
+        <div class="loader-name">Ahmad Abdan S.</div>
+        <div class="loader-bar"><span></span></div>
+    </div>
+
+    <div class="page-content">
+        <header class="site-header">
+            <a href="#about" class="brand">Abdan<span>.</span></a>
+            <nav>
+                <ul>
+                    <li><a href="#about">Tentang Saya</a></li>
+                    <li><a href="#projects">Proyek</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="about" class="section hero-section">
+                <div class="about-card">
+                    <div class="about-text">
+                        <p class="eyebrow">Tentang Saya</p>
+                        <h1>Halo, saya <span>Ahmad Abdan S.</span></h1>
+
+                        <p>
+                            Seorang kreator digital yang memiliki passion dalam pengembangan teknologi, desain, dan musik.
+                            Saya percaya bahwa inovasi lahir dari perpaduan antara kreativitas, rasa ingin tahu, dan kemauan untuk terus belajar.
+                        </p>
+
+                        <p>
+                            Berawal dari pendidikan di <strong>SMAS Manarul Qur'an</strong>, saya membangun fondasi disiplin, tanggung jawab, dan semangat untuk terus berkembang.
+                            Saat ini saya berfokus pada pengembangan website modern, pemrograman, serta berbagai solusi digital yang memberikan pengalaman terbaik bagi pengguna.
+                        </p>
+
+                        <p>
+                            Saya senang mempelajari teknologi baru, menghadapi tantangan, dan mengubah sebuah ide menjadi produk yang bermanfaat.
+                            Bagi saya, setiap proyek adalah kesempatan untuk menciptakan sesuatu yang bernilai, baik bagi individu, bisnis, maupun masyarakat.
+                        </p>
+
+                        <div class="about-highlights">
+                            <span>💻 Web Developer</span>
+                            <span>🎨 UI/UX Design</span>
+                            <span>🎵 Music Enthusiast</span>
+                            <span>🚀 Problem Solver</span>
+                            <span>📚 Lifelong Learner</span>
+                        </div>
+                    </div>
+
+                    <div class="about-media">
+                        <div class="profile-card">
+                            <img src="imgprofile/profile1.jpg" alt="Foto Profil Ahmad Abdan S." loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="section">
+                <div class="section-heading">
+                    <p class="eyebrow">Proyek</p>
+                    <h2>Beberapa karya yang saya buat</h2>
+                </div>
+                <div class="project-grid">
+                    <article class="project">
+                        <img src="imgproject/proyek1.jpg" alt="Proyek 1" loading="lazy">
+                        <h3>Web &amp; App Laporan Penjualan</h3>
+                        <p>Website dan aplikasi sederhana yang membantu mencatat penjualan harian dengan lebih rapi dan efisien.</p>
+                    </article>
+                    <article class="project">
+                        <img src="imgproject/proyek2.jpg" alt="Proyek 2" loading="lazy">
+                        <h3>Website AX_Pannel</h3>
+                        <p>Website saya yang menyediakan layanan jasa suntik semua akun sosmed.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contact" class="section">
+                <div class="section-heading">
+                    <p class="eyebrow">Kontak</p>
+                    <h2>Hubungi saya</h2>
+                </div>
+                <div class="contact-wrap">
+                    <div class="contact-card">
+                        <h3>Siap berkolaborasi?</h3>
+                        <p>Jika Anda ingin bekerja sama, mengirim ide, atau sekadar menyapa, silakan isi form di samping.</p>
+                    </div>
+                    <form id="contactForm">
+                        <label for="name">Nama:</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <label for="message">Pesan:</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+
+                        <label for="method">Kirim via:</label>
+                        <select id="method" name="method" required>
+                            <option value="">-- Pilih Metode --</option>
+                            <option value="whatsapp">WhatsApp</option>
+                            <option value="email">Email</option>
+                            <option value="sms">SMS</option>
+                        </select>
+
+                        <button type="submit">Kirim</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Ahmad Abdan S. Semua hak cipta dilindungi.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
